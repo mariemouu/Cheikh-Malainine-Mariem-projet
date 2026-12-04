@@ -57,4 +57,4 @@ h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8
 /* ---------- FAQ ---------- */
 details { background: var(--fond); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
 summary { font-weight: 700; cursor: pointer; }
-details[open] }
+details[open]
