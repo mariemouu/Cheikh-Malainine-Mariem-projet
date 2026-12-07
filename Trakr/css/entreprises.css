@@ -1,0 +1,81 @@
+:root {
+    --noir: #111111;
+    --violet: #8b68d7;
+    --jaune: #DDF849;
+    --vert: #48da7692;
+    --rose: #ff69b4;
+    --rouge: #ff0000;
+    --fond: #cddba8;
+    --gris: #f4f4f6;
+    --blanc: #ffffff;
+}
+
+body {
+    background-color: var(--gris);
+}
+/* ---------- En-tête et menu ---------- */
+body > header {
+    position: sticky; top: 0;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 14px 6%;
+    background-color: var(--blanc);
+    border-radius: 30px;
+}
+/* barre du haut */
+main div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background-color: var(--blanc);
+    border-radius: 15px;
+}
+
+main div h1 {
+    margin: 0;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    margin-left: auto;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--vert);
+    cursor: pointer;
+}
+
+/* cartes */
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+article {
+    padding: 20px;
+    background-color: var(--blanc);
+    border-radius: 15px;
+    border-top: 5px solid var(--vert);
+}
+
+article h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+article h3 {
+    margin-bottom: 5px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+article p {
+    margin: 5px 0;
+}

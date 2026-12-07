@@ -22,12 +22,6 @@ body > header {
     border-radius: 30px;
 }
 
-nav ul a.active {
-    background-color: var(--rose);
-    border-color: var(--rose);
-    color: var(--blanc);
-}
-
 /* calendrier + prochaines actions */
 main {
     display: grid;;
