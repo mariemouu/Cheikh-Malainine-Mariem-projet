@@ -1,0 +1,6 @@
+/* Sur petit écran : une seule colonne */
+@media (max-width: 600px) {
+    .candidatures {
+        grid-template-columns: 1fr;
+    }
+}

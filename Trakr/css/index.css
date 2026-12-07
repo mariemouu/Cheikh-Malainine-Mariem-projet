@@ -1,60 +1,89 @@
 :root {
     --noir: #111111;
     --violet: #8b68d7;
-    --jaune:#DDF849;
+    --jaune: #DDF849;
     --vert: #48da7692;
     --rose: #ff69b4;
     --rouge: #ff0000;
     --fond: #cff7de;
     --gris: #f4f4f6;
-    --blanc: #ffffff
-    }
+    --blanc: #ffffff;
+}
+
+body {
+    background-color: var(--gris);
+}
 
 /* ---------- En-tête et menu ---------- */
-    body > header {
-  position: sticky; top: 0; z-index: 10;
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 12px; padding: 14px 6%;
-  background-color: var(--blanc);
-  border-radius: 30px;
+body > header {
+    position: sticky; top: 0;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 14px 6%;
+    background-color: var(--blanc);
+    border-radius: 30px;
 }
 
 nav ul {
-  list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
-  display:flex; gap:6px;
+    list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
+    display: flex; gap: 6px;
 }
- nav ul a {
+
+nav ul a {
     display: block; border: 1px solid var(--vert); padding: 6px;
-    text-decoration: none; border-radius: 30px; background-color: var(--vert); color: var(--noir); font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none; border-radius: 30px; background-color: var(--vert); color: var(--noir);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
+
 nav ul a:hover {
     background-color: var(--blanc); color: var(--noir);
 }
 
 /* ---------- Contenu principal ---------- */
 main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
-h1 { font-size: 2.2rem; margin: 10px 0 20px; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; }
-h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: var(--vert); border-radius: 3px;
+
+h1 { font-size: 2.2rem; margin: 10px 0 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; }
+
+h1::after {
+    content: ""; display: block; width: 70px; height: 6px; margin-top: 8px;
+    background: var(--vert); border-radius: 3px;
 }
 
 /* ---------- Grille de candidatures ---------- */
 .candidatures {
-  flex: wrap;
-  display: flex; gap: 20px;
-}
-.candidature {
-  flex: 1 1 calc(33.333% - 20px);
-  background-color: var(--blanc);
-  border-radius: 10px;
-  padding: 20px;
-  border: 3px solid var(--vert);
-  box-shadow: 0px 4px 6px rgba(175, 172, 172, 0.1);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
 }
 
+.candidature {
+    --couleur: var(--vert);
+    padding: 24px;
+    background-color: var(--blanc);
+    border-radius: 16px;
+    border-left: 6px solid var(--couleur);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.nombre {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--noir);
+}
+
+.label {
+    margin: 4px 0 0;
+    color: #6b7280;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
 /* ---------- Agenda ---------- */
-.agenda 
+.agenda {
+
+ }
 
 /* ---------- FAQ ---------- */
 details { background: var(--fond); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
 summary { font-weight: 700; cursor: pointer; }
-details[open]

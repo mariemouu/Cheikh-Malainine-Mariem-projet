@@ -43,7 +43,5 @@ nav ul {
 nav ul a:hover {
     background-color: var(--blanc); color: var(--noir);
 }
-body {
-    display: flex;
-    margin: 0;
-    }
+/* ---------- colonnes ---------- */
+.board 
