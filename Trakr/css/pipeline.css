@@ -1,47 +1,83 @@
 :root {
     --noir: #111111;
     --violet: #8b68d7;
-    --jaune:#DDF849;
+    --jaune: #DDF849;
     --vert: #48da7692;
     --rose: #ff69b4;
     --rouge: #ff0000;
     --fond: #cff7de;
     --gris: #f4f4f6;
-    --blanc: #ffffff
-    }
-
-/* ---------- En-tête et menu ---------- */
-    body > header {
-  position: sticky; top: 0; z-index: 10;
-  display: flex; flex-wrap: wrap; align-items:flex-start; justify-content: space-between;
-  gap: 12px; padding: 14px 6%;
-  background-color: var(--blanc);
-  border-radius: 30px;
+    --blanc: #ffffff;
 }
 
-nav ul {
-  list-style: none; 
-  flex-wrap: wrap; margin: 0; padding: 0;
-  display:flex; gap:6px;
-  flex-direction: column;
+/* barre du haut */
+main > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background-color: var(--blanc);
+    border-radius: 15px;
 }
- nav ul a {
-    display: block; border: 1px solid var(--vert); padding: 6px;
-    text-decoration: none; border-radius: 30px; background-color: var(--vert); color: var(--noir); font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+main > div h1 {
+    margin: 0;
 }
-nav ul a:hover {
-    background-color: var(--blanc); color: var(--noir);
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
 }
-nav ul {
-  list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
-  display:flex; gap:6px;
+
+button {
+    margin-left: auto;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--vert);
+    cursor: pointer;
 }
- nav ul a {
-    display: block; border: 1px solid var(--vert); padding: 6px;
-    text-decoration: none; border-radius: 30px; background-color: var(--vert); color: var(--noir); font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+/* colonnes */
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--blanc);
+    border-radius: 15px;
 }
-nav ul a:hover {
-    background-color: var(--blanc); color: var(--noir);
+
+section div {
+    padding: 10px;
+    background-color: var(--gris);
+    border-radius: 10px;
+    min-height: 250px;
 }
-/* ---------- colonnes ---------- */
-.board 
+
+section h2 {
+    margin-top: 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* cartes */
+article {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: var(--blanc);
+    border-radius: 10px;
+    border-left: 4px solid var(--vert);
+}
+
+article h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+article p {
+    margin: 3px 0;
+    font-size: 14px;
+}

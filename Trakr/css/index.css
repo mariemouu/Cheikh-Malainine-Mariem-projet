@@ -78,12 +78,19 @@ h1::after {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-
 /* ---------- Agenda ---------- */
 .agenda {
-
- }
+    --couleur: var(--vert);
+    padding: 24px;
+    background-color: var(--blanc);
+    border-radius: 16px;
+    border-left: 6px solid var(--couleur);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    justify-content: space-around;
+}
 
 /* ---------- FAQ ---------- */
 details { background: var(--fond); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
 summary { font-weight: 700; cursor: pointer; }
+

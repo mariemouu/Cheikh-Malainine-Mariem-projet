@@ -1,0 +1,86 @@
+:root {
+    --noir: #111111;
+    --violet: #8b68d7;
+    --jaune: #DDF849;
+    --vert: #48da7692;
+    --rose: #ff69b4;
+    --rouge: #ff0000;
+    --fond: #cff7de;
+    --gris: #f4f4f6;
+    --blanc: #ffffff;
+}
+
+body {
+    background-color: var(--gris);
+}
+/* ---------- En-tête et menu ---------- */
+body > header {
+    position: sticky; top: 0;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 14px 6%;
+    background-color: var(--blanc);
+    border-radius: 30px;
+}
+
+nav ul a.active {
+    background-color: var(--rose);
+    border-color: var(--rose);
+    color: var(--blanc);
+}
+
+/* calendrier + prochaines actions */
+main {
+    display: grid;;
+    gap: 20px;
+}
+
+h1, .candidatures {
+    
+}
+
+section, aside {
+    padding: 20px;
+    background-color: var(--blanc);
+    border-radius: 15px;
+}
+
+section h2, aside h2 {
+    margin-top: 0;
+}
+
+/* tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 10px;
+    color: gray;
+}
+
+th {
+    padding: 8px;
+    background-color: var(--fond);
+    font-size: 14px;
+}
+
+td {
+    height: 100px;
+    padding: 5px;
+    border: 1px solid #dbd9d9;
+    vertical-align: top;
+    font-size: 13px;
+}
+/*À venir*/
+aside h3 {
+    margin-bottom: 10px;
+    background-color: var(--vert);
+    color: var(--noir);
+}
+
+aside ul {
+    margin-top: 0;
+    padding-left: 20px;
+}
+

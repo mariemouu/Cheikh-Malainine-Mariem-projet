@@ -1,29 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Page des entreprises du site web">
-    <title>Document</title>
+    <title>Trakr - Entreprises</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/entreprises.css">
 </head>
 <body>
-    <h1> preview de la page des entreprises </h1>
-    <img src="img/Entreprises.png" alt="Image de la page des entreprises" width="200">
+    <header>
+        <a href="index.html">
+            <img src="img/Logo.svg" alt="Logo du site web" width="100">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="entreprises.html" class="active">Entreprises</a></li>
+                <li><a href="pipeline.html">Pipeline</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h2> sommaire </h2>
-    <ul>
-        <li>
-            <a href="index.html">Page d'accueil</a>
-        </li>
-        <li>
-            <a href="agenda.html">Page de l'agenda</a>
-        </li>
-        <li>
-            <a href="pipeline.html">Page du pipeline</a>
-        </li>
-        <li>
-            <a href="ressources.html">Page des ressources</a>
-        </li>
-    </ul>
+    <main>
+        <div class="entreprises-top">
+            <h1>Entreprises</h1>
+            <input type="search" placeholder="Rechercher...">
+            <button>+ Ajouter</button>
+        </div>
+
+        <section class="liste-entreprises">
+
+            <article class="entreprise">
+                <h2>Entreprise X</h2>
+                <h3>L'entreprise</h3>
+                <p>Secteur : Web</p>
+                <p>Ville : Paris</p>
+                <h3>Le poste</h3>
+                <p>Développeuse web en alternance</p>
+                <h3>Recrutement</h3>
+                <p>Swen Jsp</p>
+                <p><a href="mailto:swen.jsp@gmail.com">swen.jsp@gmail.com</a></p>
+            </article>
+
+            <article class="entreprise">
+                <h2>Entreprise Y</h2>
+                <h3>L'entreprise</h3>
+                <p>Secteur : Communication</p>
+                <p>Ville : Lyon</p>
+                <h3>Le poste</h3>
+                <p>Intégratrice web en alternance</p>
+                <h3>Recrutement</h3>
+                <p>Pierre cailloux</p>
+                <p><a href="mailto:pierre.cailloux@gmail.com">pierre.cailloux@gmail.com</a></p>
+            </article>
+
+            <article class="entreprise">
+                <h2>Entreprise Z</h2>
+                <h3>L'entreprise</h3>
+                <p>Secteur : E-commerce</p>
+                <p>Ville : Nantes</p>
+                <h3>Le poste</h3>
+                <p>Développeuse front-end en alternance</p>
+                <h3>Recrutement</h3>
+                <p>Mariem cm</p>
+                <p><a href="mailto:mariem.cm@gmail.com">mariem.cm@gmail.com</a></p>
+            </article>
+
+        </section>
+    </main>
 </body>
 </html>
