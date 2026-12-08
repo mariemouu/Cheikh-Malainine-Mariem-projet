@@ -94,3 +94,9 @@ h1::after {
 details { background: var(--fond); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
 summary { font-weight: 700; cursor: pointer; }
 
+#burger { background: var(--jaune); 
+          padding: 10px 15px; 
+          border: none; 
+          border-radius: 6px; 
+          cursor: pointer;
+          display: none; }

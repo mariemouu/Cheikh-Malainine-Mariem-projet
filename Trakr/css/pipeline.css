@@ -1,14 +1,3 @@
-:root {
-    --noir: #111111;
-    --violet: #8b68d7;
-    --jaune: #DDF849;
-    --vert: #48da7692;
-    --rose: #ff69b4;
-    --rouge: #ff0000;
-    --fond: #cff7de;
-    --gris: #f4f4f6;
-    --blanc: #ffffff;
-}
 
 /* barre du haut */
 main > div {

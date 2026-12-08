@@ -1,6 +1,58 @@
-/* Sur petit écran : une seule colonne */
-@media (max-width: 600px) {
+/* téléphone */
+@media (max-width: 767px) {
+    body > header {
+        justify-content: space-between;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    main {
+        padding: 15px;
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
     .candidatures {
         grid-template-columns: 1fr;
+    }
+
+    .agenda {
+        flex-direction: column;
+    }
+
+    main > div {
+        flex-wrap: wrap;
+    }
+
+    button {
+        margin-left: 0;
+    }
+
+    section {
+        grid-template-columns: 1fr;
+        overflow-x: auto;
+    }
+
+    section div {
+        min-height: auto;
+    }
+
+    #burger {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+    }
+
+    .menu.ouverte {
+        display: block;
     }
 }

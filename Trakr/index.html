@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Page d'accueil du site web">
     <title>Trakr</title>
-    <link rel="stylesheet" href="css/index.css">
-    <link rel="stylsheet"  href="responsive.css">
+    <link rel="stylesheet" href="css/index.css"><script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
     <header>
         <a href="index.html">
-            <img src="img/Logo.svg" alt="Logo du site web" width="100">
+            <img src="img/logo.svg" alt="Logo du site web" width="100">
         </a>
-        <nav>
+        <button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav id="menu" class="menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="agenda.html">Agenda</a></li>

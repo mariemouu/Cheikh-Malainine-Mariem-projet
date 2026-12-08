@@ -1,35 +1,7 @@
-:root {
-    --noir: #111111;
-    --violet: #8b68d7;
-    --jaune: #DDF849;
-    --vert: #48da7692;
-    --rose: #ff69b4;
-    --rouge: #ff0000;
-    --fond: #cff7de;
-    --gris: #f4f4f6;
-    --blanc: #ffffff;
-}
-
-body {
-    background-color: var(--gris);
-}
-/* ---------- En-tête et menu ---------- */
-body > header {
-    position: sticky; top: 0;
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-    gap: 12px; padding: 14px 6%;
-    background-color: var(--blanc);
-    border-radius: 30px;
-}
-
 /* calendrier + prochaines actions */
 main {
-    display: grid;;
+    display: grid;
     gap: 20px;
-}
-
-h1, .candidatures {
-    
 }
 
 section, aside {
@@ -77,4 +49,3 @@ aside ul {
     margin-top: 0;
     padding-left: 20px;
 }
-

@@ -1,26 +1,4 @@
-:root {
-    --noir: #111111;
-    --violet: #8b68d7;
-    --jaune: #DDF849;
-    --vert: #48da7692;
-    --rose: #ff69b4;
-    --rouge: #ff0000;
-    --fond: #cddba8;
-    --gris: #f4f4f6;
-    --blanc: #ffffff;
-}
 
-body {
-    background-color: var(--gris);
-}
-/* ---------- En-tête et menu ---------- */
-body > header {
-    position: sticky; top: 0;
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-    gap: 12px; padding: 14px 6%;
-    background-color: var(--blanc);
-    border-radius: 30px;
-}
 /* barre du haut */
 main div {
     display: flex;
