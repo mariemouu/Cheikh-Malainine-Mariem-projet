@@ -1,17 +1,12 @@
 /* téléphone */
 @media (max-width: 767px) {
-    body > header {
-        justify-content: space-between;
-    }
 
     nav ul {
-        justify-content: center;
         flex-direction: column;
     }
 
     main {
         padding: 15px;
-        grid-template-columns: 1fr;
     }
 
     h1 {

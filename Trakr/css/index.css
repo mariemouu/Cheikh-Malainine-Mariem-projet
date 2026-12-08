@@ -12,40 +12,78 @@
 
 body {
     background-color: var(--gris);
+    color: var(--noir);
+    transition: background-color 0.3s, color 0.3s;
 }
 
 /* ---------- En-tête et menu ---------- */
-body > header {
-    position: sticky; top: 0;
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-    gap: 12px; padding: 14px 6%;
+body>header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 6%;
     background-color: var(--blanc);
     border-radius: 30px;
 }
 
 nav ul {
-    list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
-    display: flex; gap: 6px;
+    list-style: none;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 6px;
 }
 
 nav ul a {
-    display: block; border: 1px solid var(--vert); padding: 6px;
-    text-decoration: none; border-radius: 30px; background-color: var(--vert); color: var(--noir);
+    display: block;
+    border: 1px solid var(--vert);
+    padding: 6px;
+    text-decoration: none;
+    border-radius: 30px;
+    background-color: var(--vert);
+    color: var(--noir);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 nav ul a:hover {
-    background-color: var(--blanc); color: var(--noir);
+    background-color: var(--blanc);
+}
+
+#burger {
+    background: var(--jaune);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: none;
 }
 
 /* ---------- Contenu principal ---------- */
-main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 5% 48px;
+}
 
-h1 { font-size: 2.2rem; margin: 10px 0 20px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; }
+h1 {
+    font-size: 2.2rem;
+    margin: 10px 0 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
 
 h1::after {
-    content: ""; display: block; width: 70px; height: 6px; margin-top: 8px;
-    background: var(--vert); border-radius: 3px;
+    content: "";
+    display: block;
+    width: 70px;
+    height: 6px;
+    margin-top: 8px;
+    background: var(--vert);
+    border-radius: 3px;
 }
 
 /* ---------- Grille de candidatures ---------- */
@@ -57,11 +95,10 @@ h1::after {
 }
 
 .candidature {
-    --couleur: var(--vert);
     padding: 24px;
     background-color: var(--blanc);
     border-radius: 16px;
-    border-left: 6px solid var(--couleur);
+    border-left: 6px solid var(--vert);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
@@ -80,7 +117,6 @@ h1::after {
 
 /* ---------- Agenda ---------- */
 .agenda {
-    --couleur: var(--vert);
     padding: 24px;
     background-color: var(--blanc);
     border-radius: 16px;
@@ -91,12 +127,76 @@ h1::after {
 }
 
 /* ---------- FAQ ---------- */
-details { background: var(--fond); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.06); }
-summary { font-weight: 700; cursor: pointer; }
+details {
+    background: var(--fond);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+}
 
-#burger { background: var(--jaune); 
-          padding: 10px 15px; 
-          border: none; 
-          border-radius: 6px; 
-          cursor: pointer;
-          display: none; }
+summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* ---------- footr ---------- */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: var(--blanc);
+    border-radius: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #6b7280;
+}
+/* ---------- Bouton thème ---------- */
+#theme {
+    margin-left: auto;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#theme:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    transform: scale(1.05);
+}
+
+.soleil {
+    display: none;
+}
+
+/* ---------- Mode sombre ---------- */
+body.dark {
+    --noir: #f4f4f6;
+    --blanc: #1f1f27;
+    --gris: #121217;
+    --fond: #1f3a2a;
+}
+
+body.dark #theme:hover {
+    background-color: rgba(235, 225, 225, 0.1);
+}
+
+body.dark .soleil {
+    display: inline;
+}
+
+body.dark .lune {
+    display: none;
+}
+
+body.dark article a {
+    color: var(--jaune);
+}
+
+body.dark header img {
+    filter: invert(1) hue-rotate(180deg);
+}
