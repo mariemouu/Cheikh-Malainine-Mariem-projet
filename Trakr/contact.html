@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page de contact du site web">
+    <title>Trakr - Contact</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.svg" alt="Logo du site web" width="100">
+        </a>
+        <button id="theme" type="button" aria-label="Changer le thème">
+            <span class="lune">🌙</span>
+            <span class="soleil">☀️</span>
+        </button>
+        <button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav id="menu" class="menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="entreprises.html">Entreprises</a></li>
+                <li><a href="pipeline.html">Pipeline</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1>Me joindre :</h1>
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <a href="docs/cv-mariem.pdf" target="_blank" rel="noopener noreferrer">
+                    <img src="img/cv-.jpg" alt="Voir mon CV (PDF)">
+                </a>
+            </div>
+            <div class="swiper-slide">
+                <a href="https://www.linkedin.com/in/mariem-cheikh-malainine" target="_blank" rel="noopener noreferrer">
+                    <img src="img/linkedin.jpg" alt="Voir mon profil LinkedIn">
+                </a>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+        <section class="contact">
+        <h2>M'écrire</h2>
+        <form action="https://formspree.io/f/TON-ID" method="POST">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+     <footer>
+        <p>Mariem Cheikh Malainine</p>
+        <p>Objectif : trouver une alternance pour Septembre 2027</p>
+        <a href="contact.html">contact</a>
+    </footer>
+</body>

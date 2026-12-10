@@ -1,0 +1,64 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.swiper {
+    max-width: 800px;
+    --swiper-theme-color: #4B00EB;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+}
+.contact {
+    max-width: 800px;
+    margin: 40px auto 0;
+    padding: 24px;
+    background-color: var(--blanc);
+    border-radius: 12px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 10px;
+    border: 1px solid var(--violet);
+    border-radius: 6px;
+    font: inherit;
+    background-color: var(--blanc);
+    color: var(--noir);
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: 3px solid var(--violet);
+}
+
+.contact button {
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 12px 24px;
+    background: var(--jaune);
+    border: 1px solid var(--noir);
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
