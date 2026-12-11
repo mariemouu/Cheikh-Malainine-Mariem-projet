@@ -18,6 +18,7 @@ h1 {
     aspect-ratio: 16/9;
     object-fit: cover;
 }
+
 .contact {
     max-width: 800px;
     margin: 40px auto 0;
@@ -55,10 +56,4 @@ h1 {
 .contact button {
     align-self: flex-start;
     margin-top: 12px;
-    padding: 12px 24px;
-    background: var(--jaune);
-    border: 1px solid var(--noir);
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
 }

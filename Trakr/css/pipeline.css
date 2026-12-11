@@ -70,3 +70,27 @@ article p {
     margin: 3px 0;
     font-size: 14px;
 }
+
+/*bouton supp*/
+article {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: var(--blanc);
+    border-radius: 10px;
+    border-left: 4px solid var(--vert);
+}
+
+article button {
+    order: 1;
+    align-self: flex-end;
+    margin: 8px 0 0;
+    padding: 3px 10px;
+    background-color: transparent;
+    color: var(--rouge);
+    border: 1px solid var(--rouge);
+    border-radius: 30px;
+    font-size: 12px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}

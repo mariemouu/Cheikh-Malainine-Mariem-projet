@@ -57,3 +57,50 @@ article h3 {
 article p {
     margin: 5px 0;
 }
+
+article button {
+    display: block;
+    margin: 0 auto 10px;
+    padding: 6px 14px;
+    background-color: transparent;
+    color: var(--rouge);
+    border: 1px solid var(--rouge);
+    border-radius: 30px;
+    font-size: 13px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+article button:hover {
+    background-color: var(--rouge);
+    color: #ffffff;
+}
+
+article button:focus-visible {
+    outline: 3px solid var(--violet);
+    outline-offset: 2px;
+}
+article a {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 4px 10px;
+    color: var(--violet);
+    background-color: var(--vert);
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+article a::before {
+    content: "✉️ ";
+}
+
+article a:hover {
+    background-color: var(--violet);
+    color: var(--blanc);
+}
+
+article a:focus-visible {
+    outline: 3px solid var(--violet);
+    outline-offset: 2px;
+}
